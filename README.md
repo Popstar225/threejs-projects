@@ -1,4 +1,4 @@
-# Three JS Projects
+# Three.js Projects
 <a href="https://3dprojects.netlify.app/projects/custom-chairs/"><h2>3D Model Color Customizer App</h1>Click here </a>to design your own chair
 
 <p>Fully customizable with complex textures like wood, metal, silk etc</p>
